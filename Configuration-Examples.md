@@ -41,7 +41,7 @@ To match standard `@todo` tags:
 A useful exclude globs list:
 
 ```
-"todo-tree.excludeGlobs": [
+"todo-tree.filtering.excludeGlobs": [
         "**/vendor/**",
         "**/node_modules/**",
         "**/dist/**",
