@@ -1,8 +1,10 @@
 # Regexs for various languages
 
+If you are modifying the settings directly in `settings.json` you'll need to escape the backslashes, as shown in these examples. If you are using the setting GUI, you only need one backslash.
+
 ## JavaDoc 
 
-`(//|#|<!--|/\\*|^\\s*\\*)\\s*($TAGS)`
+`"todo-tree.regex.regex": "(//|#|<!--|/\\*|^\\s*\\*)\\s*($TAGS)"`
 
 It will match
 - `//`
@@ -15,25 +17,23 @@ Also works with JS, BASH, PHP, HTML, CSS, MD, JSON, XML.
 
 ## Ocaml (and other ML languages using `(* comment *)` style comments)
 
-`((//|#|<!--|;|/\*|^|\(\*)\s*($TAGS)`
+`"todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^|\\(\\*)\\s*($TAGS)"`
 
 ## PQSL
 
-`((//|#|<!--|;|/\*|^|\(\*|--)\s*($TAGS)`
+`"todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^|\\(\\*|--)\\s*($TAGS)"`
 
 ## PHP
 
 To match standard `@todo` tags:
 
 ```
-{
-    "todo-tree.regex.regex": "((//|#|<!--|;|/?\\*|^)\\s*($TAGS)",
-    "todo-tree.general.tags": [
-        "@todo",
-        "TODO",
-        "FIXME"
-      ]
-}
+"todo-tree.regex.regex": "((//|#|<!--|;|/?\\*|^)\\s*($TAGS)",
+"todo-tree.general.tags": [
+    "@todo",
+    "TODO",
+    "FIXME"
+  ]
 ```
 
 # Globs
