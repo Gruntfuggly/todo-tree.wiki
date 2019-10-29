@@ -17,18 +17,18 @@ Also works with JS, BASH, PHP, HTML, CSS, MD, JSON, XML.
 
 ## Ocaml (and other ML languages using `(* comment *)` style comments)
 
-`"todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^|\\(\\*)\\s*($TAGS)"`
+`"todo-tree.regex.regex": "(//|#|<!--|;|/\\*|^|\\(\\*)\\s*($TAGS)"`
 
 ## PQSL
 
-`"todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^|\\(\\*|--)\\s*($TAGS)"`
+`"todo-tree.regex.regex": "(//|#|<!--|;|/\\*|^|\\(\\*|--)\\s*($TAGS)"`
 
 ## PHP
 
 To match standard `@todo` tags:
 
 ```
-"todo-tree.regex.regex": "((//|#|<!--|;|/?\\*|^)\\s*($TAGS)",
+"todo-tree.regex.regex": "(//|#|<!--|;|/?\\*|^)\\s*($TAGS)",
 "todo-tree.general.tags": [
     "@todo",
     "TODO",
