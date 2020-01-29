@@ -36,6 +36,14 @@ To match standard `@todo` tags:
   ]
 ```
 
+## PUG and BAT files
+
+PUG comments: `//- TODO: Example TODO`
+
+BAT comments: `REM TODO: Another example`
+
+`"todo-tree.regex.regex": "(//|//-|#|<!--|;|REM|/\\*|^)\\s*($TAGS)"`
+
 # Mulitline regexs
 
 These get quite complex, so you can try the following to see if they work for you...
