@@ -36,13 +36,17 @@ To match standard `@todo` tags:
   ]
 ```
 
-## PUG and BAT files
+## Add PUG, BAT, and Markdown files
 
-PUG comments: `//- TODO: Example TODO`
+- PUG comments: `//- TODO: PUG EXAMPLE` (`\/\/-|`)
+- BAT comments: `REM TODO: BAT example` (`REM|`)
+- Markdown list: `  - TODO: Markdown Example` (`-|`)
 
-BAT comments: `REM TODO: Another example`
+`"todo-tree.regex.regex": "((\/\/|\/\/-|#|<!--|;|REM|\/\\*|^|-)\\s*($TAGS))"`
 
-`"todo-tree.regex.regex": "(//|//-|#|<!--|;|REM|/\\*|^)\\s*($TAGS)"`
+## Generic Catchall
+
+As long as your annotations end with a `:` you can try: `"todo-tree.regex.regex": "((\\s|^)($TAGS):)"`
 
 # Mulitline regexs
 
