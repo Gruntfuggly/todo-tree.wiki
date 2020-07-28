@@ -4,11 +4,23 @@ If you are modifying the settings directly in `settings.json` you'll need to esc
 
 ## COBOL
 
-`"todo-tree.regex.regex": "(//|#|<!--|;|/\\*|\\*>|^......\\*)\\s*($TAGS)"`
+```
+"todo-tree.regex.regex": "(//|#|<!--|;|/\\*|\\*>|^......\\*)\\s*($TAGS)"
+```
+
+or in the settings GUI:
+
+Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|\*>|^......\*)\s*($TAGS)`**
 
 ## JavaDoc 
 
-`"todo-tree.regex.regex": "(//|#|<!--|/\\*|^\\s*\\*)\\s*($TAGS)"`
+```
+"todo-tree.regex.regex": "(//|#|<!--|/\\*|^\\s*\\*)\\s*($TAGS)"
+```
+
+or in the settings GUI:
+
+Todo Tree: Regex: Regex: **`(//|#|<!--|/\*|^\s*\*)\s*($TAGS)`**
 
 It will match
 - `//`
@@ -21,11 +33,24 @@ Also works with JS, BASH, PHP, HTML, CSS, MD, JSON, XML.
 
 ## Ocaml (and other ML languages using `(* comment *)` style comments)
 
-`"todo-tree.regex.regex": "(//|#|<!--|;|/\\*|^|\\(\\*)\\s*($TAGS)"`
+```
+"todo-tree.regex.regex": "(//|#|<!--|;|/\\*|^|\\(\\*)\\s*($TAGS)"
+```
+
+or in the settings GUI:
+
+Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|^|\(\*)\s*($TAGS)`**
+
 
 ## PQSL
 
-`"todo-tree.regex.regex": "(//|#|<!--|;|/\\*|^|\\(\\*|--)\\s*($TAGS)"`
+```
+"todo-tree.regex.regex": "(//|#|<!--|;|/\\*|^|\\(\\*|--)\\s*($TAGS)"
+```
+
+or in the settings GUI:
+
+Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|^|\(\*|--)\s*($TAGS)`**
 
 ## PHP
 
@@ -40,6 +65,10 @@ To match standard `@todo` tags:
   ]
 ```
 
+or in the settings GUI:
+
+Todo Tree: Regex: Regex: **`(//|#|<!--|;|/?\*|^)\s*($TAGS)`**
+
 ## Add PUG, BAT, and Markdown files
 
 - PUG comments: `//- TODO: PUG EXAMPLE` (`\/\/-|`)
@@ -48,11 +77,19 @@ To match standard `@todo` tags:
 
 `"todo-tree.regex.regex": "((\/\/|\/\/-|#|<!--|;|REM|\/\\*|^|-)\\s*($TAGS))"`
 
+or in the settings GUI:
+
+Todo Tree: Regex: Regex: **`((\/\/|\/\/-|#|<!--|;|REM|\/\*|^|-)\s*($TAGS))`**
+
 ## Generic Catchall
 
 As long as your annotations end with a `:` you can try: `"todo-tree.regex.regex": "((\\s|^)($TAGS):)"`
 
-# Mulitline regexs
+or in the settings GUI:
+
+Todo Tree: Regex: Regex: **`((\s|^)($TAGS):)`**
+
+# Multiline regexs
 
 These get quite complex, so you can try the following to see if they work for you...
 
@@ -67,6 +104,15 @@ These get quite complex, so you can try the following to see if they work for yo
 ```
 "todo-tree.regex.regex": "((//|#|;)[ ]*($TAGS)[^\\n]*)|(/\\*(\\*?\\s*)*($TAGS)(.|\\n|\\r)*?\\*/)|(<!--\\s*($TAGS)(.|\\n|\\r)*?-->)"
 ```
+
+or in the settings GUI:
+
+Todo Tree: Regex: Regex: **`(?:(?://|#|<!--|;|/\*\*?|\*)\s*($TAGS)|^\s*- \[ \])`**
+
+Todo Tree: Regex: Regex: **`((//|#|;|\*)[ ]*($TAGS)[^\n]*)|(/\*(\*?\s*)*($TAGS)(.|\n|\r)*?\*/)|(<!--\s*($TAGS)(.|\n|\r)*?-->)`**
+
+Todo Tree: Regex: Regex: **`((//|#|;)[ ]*($TAGS)[^\n]*)|(/\*(\*?\s*)*($TAGS)(.|\n|\r)*?\*/)|(<!--\s*($TAGS)(.|\n|\r)*?-->)`**
+
 
 # Globs
 
