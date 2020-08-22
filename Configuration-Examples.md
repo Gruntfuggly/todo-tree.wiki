@@ -12,7 +12,7 @@ or in the settings GUI:
 
 Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|\*>|^......\*)\s*($TAGS)`**
 
-##
+## LaTeX
 
 ```
 "todo-tree.regex": "((//|#|<!--|;|/\\*|^|%|\\\\\\)\\s*($TAGS)\\{*|^\\s*- \\[ \\])"
