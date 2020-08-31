@@ -15,7 +15,7 @@ Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|\*>|^......\*)\s*($TAGS)`**
 ## LaTeX
 
 ```
-"todo-tree.regex": "((//|#|<!--|;|/\\*|^|%|\\\\\\)\\s*($TAGS)\\{*|^\\s*- \\[ \\])"
+"todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^|%|\\\\\\)\\s*($TAGS)\\{*|^\\s*- \\[ \\])"
 ```
 
 or in the settings GUI:
