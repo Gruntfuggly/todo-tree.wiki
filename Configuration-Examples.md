@@ -15,12 +15,12 @@ Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|\*>|^......\*)\s*($TAGS)`**
 ## LaTeX
 
 ```
-"todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^|%|\\\\\\)\\s*($TAGS)\\{*|^\\s*- \\[ \\])"
+"todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^|%|\\\\)\\s*($TAGS)\\{*|^\\s*- \\[ \\])",
 ```
 
 or in the settings GUI:
 
-Todo Tree: Regex: Regex: **`((//|#|<!--|;|/\*|^|%|\\\)\s*($TAGS)\{*|^\s*- \[ \])`**
+Todo Tree: Regex: Regex: **`((//|#|<!--|;|/\*|^|%|\\)\s*($TAGS)\{*|^\s*- \[ \])`**
 
 ## JavaDoc 
 
