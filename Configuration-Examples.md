@@ -12,16 +12,6 @@ or in the settings GUI:
 
 Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|\*>|^......\*)\s*($TAGS)`**
 
-## LaTeX
-
-```
-"todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^|%|\\\\)\\s*($TAGS)\\{*|^\\s*- \\[ \\])",
-```
-
-or in the settings GUI:
-
-Todo Tree: Regex: Regex: **`((//|#|<!--|;|/\*|^|%|\\)\s*($TAGS)\{*|^\s*- \[ \])`**
-
 ## JavaDoc 
 
 ```
@@ -40,6 +30,39 @@ It will match
 - `* `(for JSDoc)
 
 Also works with JS, BASH, PHP, HTML, CSS, MD, JSON, XML.
+
+## LaTeX
+
+```
+"todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^|%|\\\\)\\s*($TAGS)\\{*|^\\s*- \\[ \\])",
+```
+
+or in the settings GUI:
+
+Todo Tree: Regex: Regex: **`((//|#|<!--|;|/\*|^|%|\\)\s*($TAGS)\{*|^\s*- \[ \])`**
+
+## Markdown
+
+The following config is useful if you want to highlight incomplete/complete TODOs.
+
+```
+"todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^)\\s*($TAGS)|^//\\s*\\[x\\]|^//\\s*\\[ \\])",
+"todo-tree.general.tags": [
+  "TODO",
+  "[x]",
+  "[ ]",
+],
+"todo-tree.highlights.customHighlight": {
+  "[x]":{
+    "foreground": "#64dd17",
+    "background":"#008800"
+  },
+  "[ ]":{
+    "foreground": "#f44336",
+    "background": "#592c2c",
+  },
+}
+```
 
 ## Ocaml (and other ML languages using `(* comment *)` style comments)
 
