@@ -12,6 +12,16 @@ or in the settings GUI:
 
 Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|\*>|^......\*)\s*($TAGS)`**
 
+## Haskell
+
+```
+"todo-tree.regex.regex": "((--\\s*($TAGS))|\\{-\\s($TAGS).*(\\n.*)*-})"
+```
+
+or in the settings GUI:
+
+Todo Tree: Regex: Regex **`((--\s*($TAGS))|\{-\s($TAGS).*(\n.*)*-})`**
+
 ## JavaDoc 
 
 ```
