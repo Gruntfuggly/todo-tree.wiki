@@ -115,7 +115,7 @@ To also match standard `todo!()` macros:
 ```
 "todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^)\\s*($TAGS)|($TAGS)!.*)",
 "todo-tree.regex.regexCaseSensitive": false,
-``
+```
 
 ## Add PUG, BAT, and Markdown files
 
