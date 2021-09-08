@@ -100,7 +100,7 @@ Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|^|\(\*|--)\s*($TAGS)`**
 To match standard `@todo` tags:
 
 ```
-"todo-tree.regex.regex": "(//|#|<!--|;|/?\\*|^)\\s*($TAGS)",
+"todo-tree.regex.regex": "(//|#|<!--|;|/?\\*|^|^[ \\t]*(-|\\d+.))\\s*($TAGS)",
 "todo-tree.general.tags": [
     "@todo",
     "TODO",
