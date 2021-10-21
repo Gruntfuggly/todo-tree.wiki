@@ -18,8 +18,6 @@ Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|\*>|^......\*)\s*($TAGS)`**
 "todo-tree.regex.regex": "(//|#|<!--|;|/\\*|!|^|^[ \\t]*(-|\d+.))\\s*($TAGS)"
 ```
 
-Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|!|^|^[ \t]*(-|\d+.))\s*($TAGS)`**
-
 or in the settings GUI:
 
 Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|!|^|^[ \t]*(-|\d+.))\s*($TAGS)`**
