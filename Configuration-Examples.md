@@ -4,7 +4,7 @@ If you are modifying the settings directly in `settings.json` you'll need to esc
 
 ## COBOL
 
-```
+```json
 "todo-tree.regex.regex": "(//|#|<!--|;|/\\*|\\*>|^......\\*)\\s*($TAGS)"
 ```
 
@@ -14,8 +14,8 @@ Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|\*>|^......\*)\s*($TAGS)`**
 
 ## Fortran
 
-```
-"todo-tree.regex.regex": "(//|#|<!--|;|/\\*|!|^|^[ \\t]*(-|\d+.))\\s*($TAGS)"
+```json
+"todo-tree.regex.regex": "(//|#|<!--|;|/\\*|!|^|^[ \\t]*(-|\\d+.))\\s*($TAGS)"
 ```
 
 or in the settings GUI:
@@ -24,7 +24,7 @@ Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|!|^|^[ \t]*(-|\d+.))\s*($TAGS)`**
 
 ## Haskell
 
-```
+```json
 "todo-tree.regex.regex": "((--\\s*($TAGS))|\\{-\\s($TAGS).*(\\n.*)*-})"
 ```
 
@@ -34,7 +34,7 @@ Todo Tree: Regex: Regex **`((--\s*($TAGS))|\{-\s($TAGS).*(\n.*)*-})`**
 
 ## JavaDoc 
 
-```
+```json
 "todo-tree.regex.regex": "(//|#|<!--|/\\*|^\\s*\\*)\\s*($TAGS)"
 ```
 
@@ -53,7 +53,7 @@ Also works with JS, BASH, PHP, HTML, CSS, MD, JSON, XML.
 
 ## LaTeX
 
-```
+```json
 "todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^|%|\\\\)\\s*($TAGS)\\{*|^\\s*- \\[ \\])",
 ```
 
@@ -65,7 +65,7 @@ Todo Tree: Regex: Regex: **`((//|#|<!--|;|/\*|^|%|\\)\s*($TAGS)\{*|^\s*- \[ \])`
 
 The following config is useful if you want to highlight incomplete/complete TODOs.
 
-```
+```json
 "todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^)\\s*($TAGS)|^//\\s*\\[x\\]|^//\\s*\\[ \\])",
 "todo-tree.general.tags": [
   "TODO",
@@ -86,7 +86,7 @@ The following config is useful if you want to highlight incomplete/complete TODO
 
 ## Ocaml (and other ML languages using `(* comment *)` style comments)
 
-```
+```json
 "todo-tree.regex.regex": "(//|#|<!--|;|/\\*|^|\\(\\*)\\s*($TAGS)"
 ```
 
@@ -97,7 +97,7 @@ Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|^|\(\*)\s*($TAGS)`**
 
 ## PQSL
 
-```
+```json
 "todo-tree.regex.regex": "(//|#|<!--|;|/\\*|^|\\(\\*|--)\\s*($TAGS)"
 ```
 
@@ -109,7 +109,7 @@ Todo Tree: Regex: Regex: **`(//|#|<!--|;|/\*|^|\(\*|--)\s*($TAGS)`**
 
 To match standard `@todo` tags:
 
-```
+```json
 "todo-tree.regex.regex": "(//|#|<!--|;|/?\\*|^|^[ \\t]*(-|\\d+.))\\s*($TAGS)",
 "todo-tree.general.tags": [
     "@todo",
@@ -122,7 +122,7 @@ To match standard `@todo` tags:
 
 To also match standard `todo!()` macros:
 
-```
+```json
 "todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^)\\s*($TAGS)|($TAGS)!.*)",
 "todo-tree.regex.regexCaseSensitive": false,
 ```
@@ -133,7 +133,9 @@ To also match standard `todo!()` macros:
 - BAT comments: `REM TODO: BAT example` (`REM|`)
 - Markdown list: `  - TODO: Markdown Example` (`-|`)
 
-`"todo-tree.regex.regex": "((\/\/|\/\/-|#|<!--|;|REM|\/\\*|^|-)\\s*($TAGS))"`
+```json
+"todo-tree.regex.regex": "((\/\/|\/\/-|#|<!--|;|REM|\/\\*|^|-)\\s*($TAGS))"
+```
 
 or in the settings GUI:
 
@@ -151,16 +153,20 @@ Todo Tree: Regex: Regex: **`((\s|^)($TAGS):)`**
 
 These get quite complex, so you can try the following to see if they work for you...
 
-```
+```json
 "todo-tree.regex.regex": "(?:(?://|#|<!--|;|/\\*\\*?|\\*)\\s*($TAGS)|^\\s*- \\[ \\])"
 ```
 
-```
+```json
 "todo-tree.regex.regex": "((//|#|;|\\*)[ ]*($TAGS)[^\\n]*)|(/\\*(\\*?\\s*)*($TAGS)(.|\\n|\\r)*?\\*/)|(<!--\\s*($TAGS)(.|\\n|\\r)*?-->)"
 ```
 
-```
+```json
 "todo-tree.regex.regex": "((//|#|;)[ ]*($TAGS)[^\\n]*)|(/\\*(\\*?\\s*)*($TAGS)(.|\\n|\\r)*?\\*/)|(<!--\\s*($TAGS)(.|\\n|\\r)*?-->)"
+```
+
+```json
+"todo-tree.regex.regex": "(//|\\*|#|<!--|;|/\\*|^|^[ \\t]*(-|\\d+.))\\s*($TAGS)"
 ```
 
 or in the settings GUI:
@@ -171,12 +177,13 @@ Todo Tree: Regex: Regex: **`((//|#|;|\*)[ ]*($TAGS)[^\n]*)|(/\*(\*?\s*)*($TAGS)(
 
 Todo Tree: Regex: Regex: **`((//|#|;)[ ]*($TAGS)[^\n]*)|(/\*(\*?\s*)*($TAGS)(.|\n|\r)*?\*/)|(<!--\s*($TAGS)(.|\n|\r)*?-->)`**
 
+Todo Tree: Regex: Regex: **`(//|\*|#|<!--|;|/\*|^|^[ \t]*(-|\d+.))\s*($TAGS)`**
 
 # Globs
 
 A useful exclude globs list:
 
-```
+```json
 "todo-tree.filtering.excludeGlobs": [
         "**/vendor/**",
         "**/node_modules/**",
