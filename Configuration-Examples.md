@@ -2,6 +2,8 @@
 
 If you are modifying the settings directly in `settings.json` you'll need to escape the backslashes, as shown in these examples. If you are using the setting GUI, you only need one backslash.
 
+*Note: I haven't personally tested all of these, so you may need to make further tweaks. <https://regex101.com/> is a useful website for experimenting.*
+
 ## COBOL
 
 ```json
