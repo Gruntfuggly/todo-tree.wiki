@@ -63,6 +63,8 @@ or in the settings GUI:
 
 Todo Tree: Regex: Regex: **`((//|#|<!--|;|/\*|^|%|\\)\s*($TAGS)\{*|^\s*- \[ \])`**
 
+*Note: For LaTeX, you will probably also want to add the tag `todo` (lowercase), or set `todo-tree.regex.regexCaseSensitive` to false.*
+
 ## Markdown
 
 The following config is useful if you want to highlight incomplete/complete TODOs.
