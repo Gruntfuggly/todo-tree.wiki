@@ -65,7 +65,7 @@ Todo Tree: Regex: Regex: **`((//|#|<!--|;|/\*|^|%|\\)\s*($TAGS)\{*|^\s*- \[ \])`
 
 *Note: For LaTeX, you will probably also want to add the tag `todo` (lowercase), or set `todo-tree.regex.regexCaseSensitive` to false.*
 
-## Lua (single and multiline comments)
+## Lua
 
 ```json
 "todo-tree.regex.regex": "--\\[\\[[\\s|\\n|\\r]*($TAGS)[\\s|\\n|\\r]*\\]\\]|--\\s*($TAGS)",
@@ -76,9 +76,11 @@ or in the settings GUI:
 Todo Tree: Regex: Regex: **`--\[\[[\s|\n]*($TAGS)[\s|\n]*\]\]|--\s*($TAGS)`**
 
 It will match
-- `--`
-- `--[[`
-- `]]`, 
+- `--` TODO
+- `--[[` TODO `]]`
+- `--[[`  
+&emsp;&emsp;TODO  
+`]]`
 
 ## Markdown
 
