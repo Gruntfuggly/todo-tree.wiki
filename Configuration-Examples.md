@@ -68,12 +68,17 @@ Todo Tree: Regex: Regex: **`((//|#|<!--|;|/\*|^|%|\\)\s*($TAGS)\{*|^\s*- \[ \])`
 ## Lua
 
 ```json
-"todo-tree.regex.regex": "(--\[\[)([\s|\n]*)($TAGS)(\s|\\n)*(\]\])|--\s*($TAGS)",
+"todo-tree.regex.regex": "(--\[\[)([\\s|\\n]*)($TAGS)(\\s|\\n)*(\]\])|--\\s*($TAGS)",
 ```
 
 or in the settings GUI:
 
-Todo Tree: Regex: Regex: **`(--\[\[)([\s|\n]*)($TAGS)(\s|\\n)*(\]\])|--\s*($TAGS)`**
+Todo Tree: Regex: Regex: **`(--\[\[)([\s|\n]*)($TAGS)(\s|\n)*(\]\])|--\s*($TAGS)`**
+
+It will match
+- `--`
+- `--[[`
+- `]]`, 
 
 ## Markdown
 
