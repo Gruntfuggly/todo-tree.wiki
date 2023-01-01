@@ -73,7 +73,7 @@ Todo Tree: Regex: Regex: **`((//|#|<!--|;|/\*|^|%|\\)\s*($TAGS)\{*|^\s*- \[ \])`
 
 or in the settings GUI:
 
-Todo Tree: Regex: Regex: **`--\[\[[\s|\n]*($TAGS)[\s|\n]*\]\]|--\s*($TAGS)`**
+Todo Tree: Regex: Regex: **`--\[\[[\s|\n|\r]*($TAGS)[\s|\n|\r]*\]\]|--\s*($TAGS)`**
 
 It will match
 - `--`
