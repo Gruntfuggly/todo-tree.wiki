@@ -76,10 +76,9 @@ or in the settings GUI:
 Todo Tree: Regex: Regex: **`--\[\[[\s|\n]*($TAGS)[\s|\n]*\]\]|--\s*($TAGS)`**
 
 It will match
-- `--` TODO
-- `--[[` TODO `]]`
+- `--`
+- `--[[`  `]]`
 - `--[[`  
-&emsp;&emsp;TODO  
 `]]`
 
 ## Markdown
