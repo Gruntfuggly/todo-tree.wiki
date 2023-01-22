@@ -161,6 +161,16 @@ or in the settings GUI:
 
 Todo Tree: Regex: Regex: **`((\/\/|\/\/-|#|<!--|;|REM|\/\*|^|-)\s*($TAGS))`**
 
+## Vim scripts
+
+```json
+"todo-tree.regex.regex": "(\"\\s|//|#|<!--|;|/\\*|^|^[ \\t]*(-|\\d+.))\\s*($TAGS)"
+```
+
+or in the settings GUI:
+
+Todo Tree: Regex: Regex: **`("\s|//|#|<!--|;|/\*|^|^[ \t]*(-|\d+.))\s*($TAGS)`**
+
 ## Generic Catchall
 
 As long as your annotations end with a `:` you can try: `"todo-tree.regex.regex": "((\\s|^)($TAGS):)"`
