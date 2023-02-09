@@ -171,6 +171,16 @@ or in the settings GUI:
 
 Todo Tree: Regex: Regex: **`("\s|//|#|<!--|;|/\*|^|^[ \t]*(-|\d+.))\s*($TAGS)`**
 
+## Visual Basic (VB)
+
+```json
+"todo-tree.regex.regex": "('|//|#|<!--|;|/\\*|^|^[ \\t]*(-|\\d+.))\\s*($TAGS)"
+```
+
+or in the settigns GUI:
+
+Todo Tree: Regex: Regex: **`('|//|#|<!--|;|/\*|^|^[ \t]*(-|\d+.))\s*($TAGS)`**
+
 ## Generic Catchall
 
 As long as your annotations end with a `:` you can try: `"todo-tree.regex.regex": "((\\s|^)($TAGS):)"`
