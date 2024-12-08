@@ -53,7 +53,7 @@ It will match
 
 Also works with JS, BASH, PHP, HTML, CSS, MD, JSON, XML.
 
-## LaTeX
+## LaTeX, MatLab (`%comment` style)
 
 ```json
 "todo-tree.regex.regex": "((//|#|<!--|;|/\\*|^|%|\\\\)\\s*($TAGS)\\{*|^\\s*- \\[ \\])",
