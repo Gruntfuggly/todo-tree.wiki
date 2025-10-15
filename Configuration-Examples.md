@@ -147,6 +147,11 @@ To also match standard `todo!()` macros:
 "todo-tree.regex.regexCaseSensitive": false,
 ```
 
+If you have any TODOs in [doc comments](https://doc.rust-lang.org/reference/comments.html#doc-comments), you can change the regex to support those:
+
+- (for block doc comments) change the first option `//` to `//!?`
+- (for "inner-syntax") change the \* option `/\\*` to `/\\*(\\*|!)?`
+
 ## Add PUG, BAT, and Markdown files
 
 - PUG comments: `//- TODO: PUG EXAMPLE` (`\/\/-|`)
