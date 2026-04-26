@@ -147,7 +147,7 @@ To also match standard `todo!()` macros:
 "todo-tree.regex.regexCaseSensitive": false,
 ```
 
-If you have any TODOs in [doc comments](https://doc.rust-lang.org/reference/comments.html#doc-comments), you can change the regex to support those:
+If you have any TODOs in [[doc comments](https://doc.rust-lang.org/reference/comments.html#doc-comments)](https://doc.rust-lang.org/reference/comments.html#doc-comments), you can change the regex to support those:
 
 - (for block doc comments) change the first option `//` to `//!?`
 - (for "inner-syntax") change the \* option `/\\*` to `/\\*(\\*|!)?`
@@ -165,6 +165,25 @@ If you have any TODOs in [doc comments](https://doc.rust-lang.org/reference/comm
 or in the settings GUI:
 
 Todo Tree: Regex: Regex: **`((\/\/|\/\/-|#|<!--|;|REM|\/\*|^|-)\s*($TAGS))`**
+
+## VHDL (including VHDL-2008)
+
+VHDL-93/2002 only supports line comments with `--`. VHDL-2008 also adds C-style block comments `/* ... */`. The regex below matches both, plus aligned `*` lines inside a block comment:
+
+```json
+"todo-tree.regex.regex": "(--+|/\\*+|^\\s*\\*)\\s*($TAGS)"
+```
+
+or in the settings GUI:
+
+Todo Tree: Regex: Regex: **`(--+|/\*+|^\s*\*)\s*($TAGS)`**
+
+It will match
+- `-- TODO: ...` (VHDL standard line comment)
+- `/* TODO: ... */` (VHDL-2008 block comment)
+- `* TODO: ...` (aligned line inside a `/* ... */` block)
+
+*Note: if you only target VHDL-93/2002, you can simplify the regex to `(--+)\s*($TAGS)`. You may also want to add hardware-specific tags such as `SYNTH`, `SIM`, `TB`, `TIMING` or `ASSERT` to `todo-tree.general.tags`.*
 
 ## Vim scripts
 
